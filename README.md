@@ -8,6 +8,8 @@ Refer to the [Steering Committee page](https://nixos.org/community/teams/steerin
 # Meeting Minutes
 
 <!-- BEGIN MINUTES -->
+- [2026-11-18](./minutes/2026-11-18.md)
+- [2026-11-11](./minutes/2026-11-11.md)
 - [2026-10-21](./minutes/2026-10-21.md)
 - [2026-08-26](./minutes/2026-08-26.md)
 - [2026-08-19](./minutes/2026-08-19.md)
@@ -48,6 +50,10 @@ As per the process rule on [asynchronous voting](./docs/process/async-voting.md)
 
 
 <!-- BEGIN VOTE LOGS -->
+- [0041: Boostrap team non-sharing of specific channels](./vote-logs/0041-bootstrap-non-sharing-channels.md)
+- [0040: Commit Bit Team Reauthorization](./vote-logs/0040-grant-proposal.md)
+- [0039: Commit Bit Team Reauthorization](./vote-logs/0039-commit-bit-team-reauthorization.md)
+- [0038: Allow moderation to not share channels](./vote-logs/0038-allow-moderation-to-not-share-channels.md)
 - [0037: Recognize the CUDA team's decision on its membership](./vote-logs/0037-cuda-team-membership.md)
 - [0036: Affirm the authority of Nixpkgs teams, including the CUDA team](./vote-logs/0036-nixpkgs-team-authority.md)
 - [0035: Constitutional amendment: referendums](./vote-logs/0035-constitutional-amendment-referendums.md)
