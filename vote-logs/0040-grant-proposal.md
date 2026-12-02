@@ -1,4 +1,4 @@
-# 0040: Commit Bit Team Reauthorization
+# 0040: Grant Proposal
 
 ## Proposal:
 
@@ -7,6 +7,8 @@ Approval of https://github.com/NixOS/org/pull/270
 **Status:** Passes
 
 Voted on during SC meeting 2026-11-11.
+
+Note: the proposal had not been finalized by the Board at that time. This was a misunderstanding and so the grant process implementation was not complete by this vote.
 
 ## Vote Outcome
 

@@ -51,7 +51,7 @@ As per the process rule on [asynchronous voting](./docs/process/async-voting.md)
 
 <!-- BEGIN VOTE LOGS -->
 - [0041: Boostrap team non-sharing of specific channels](./vote-logs/0041-bootstrap-non-sharing-channels.md)
-- [0040: Commit Bit Team Reauthorization](./vote-logs/0040-grant-proposal.md)
+- [0040: Grant Proposal](./vote-logs/0040-grant-proposal.md)
 - [0039: Commit Bit Team Reauthorization](./vote-logs/0039-commit-bit-team-reauthorization.md)
 - [0038: Allow moderation to not share channels](./vote-logs/0038-allow-moderation-to-not-share-channels.md)
 - [0037: Recognize the CUDA team's decision on its membership](./vote-logs/0037-cuda-team-membership.md)
