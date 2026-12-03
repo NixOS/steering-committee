@@ -1,4 +1,4 @@
-# 0038: Allow moderation to not share channels
+# 0040: Allow moderation to not share channels
 
 Proposal:
 

@@ -1,4 +1,4 @@
-# 0039: Commit Bit Team Reauthorization
+# 0041: Commit Bit Team Reauthorization
 
 ## Proposal:
 
