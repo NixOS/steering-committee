@@ -50,10 +50,10 @@ As per the process rule on [asynchronous voting](./docs/process/async-voting.md)
 
 
 <!-- BEGIN VOTE LOGS -->
-- [0041: Boostrap team non-sharing of specific channels](./vote-logs/0041-bootstrap-non-sharing-channels.md)
-- [0040: Grant Proposal](./vote-logs/0040-grant-proposal.md)
-- [0039: Commit Bit Team Reauthorization](./vote-logs/0039-commit-bit-team-reauthorization.md)
-- [0038: Allow moderation to not share channels](./vote-logs/0038-allow-moderation-to-not-share-channels.md)
+- [0041: Commit Bit Team Reauthorization](./vote-logs/0041-commit-bit-team-reauthorization.md)
+- [0040: Allow moderation to not share channels](./vote-logs/0040-allow-moderation-to-not-share-channels.md)
+- [0039: Boostrap team non-sharing of specific channels](./vote-logs/0039-bootstrap-non-sharing-channels.md)
+- [0038: Grant Proposal](./vote-logs/0038-grant-proposal.md)
 - [0037: Recognize the CUDA team's decision on its membership](./vote-logs/0037-cuda-team-membership.md)
 - [0036: Affirm the authority of Nixpkgs teams, including the CUDA team](./vote-logs/0036-nixpkgs-team-authority.md)
 - [0035: Constitutional amendment: referendums](./vote-logs/0035-constitutional-amendment-referendums.md)

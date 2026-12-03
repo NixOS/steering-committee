@@ -1,4 +1,4 @@
-# 0041: Boostrap team non-sharing of specific channels
+# 0039: Boostrap team non-sharing of specific channels
 
 ## Proposal:
 
