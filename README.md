@@ -50,6 +50,7 @@ As per the process rule on [asynchronous voting](./docs/process/async-voting.md)
 
 
 <!-- BEGIN VOTE LOGS -->
+- [0042: Github Org Ownership Transfer](./vote-logs/0042-github-org-ownership-transfer.md)
 - [0041: Commit Bit Team Reauthorization](./vote-logs/0041-commit-bit-team-reauthorization.md)
 - [0040: Allow moderation to not share channels](./vote-logs/0040-allow-moderation-to-not-share-channels.md)
 - [0039: Boostrap team non-sharing of specific channels](./vote-logs/0039-bootstrap-non-sharing-channels.md)
