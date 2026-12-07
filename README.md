@@ -8,6 +8,7 @@ Refer to the [Steering Committee page](https://nixos.org/community/teams/steerin
 # Meeting Minutes
 
 <!-- BEGIN MINUTES -->
+- [2026-11-25](./minutes/2026-11-25.md)
 - [2026-11-18](./minutes/2026-11-18.md)
 - [2026-11-11](./minutes/2026-11-11.md)
 - [2026-10-21](./minutes/2026-10-21.md)
